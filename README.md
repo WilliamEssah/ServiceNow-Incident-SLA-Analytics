@@ -42,8 +42,6 @@ Python ETL & Feature Engineering (Deduplication + resolution_hours)
 
 ## Visual Previews
 
-### Priority Resolution Performance
-![Priority Resolution Performance](images/priority_performance.png)
-
-### Top Incident Categories
-![Top Incident Categories](images/top_categories.png)
+| Priority Resolution Performance | Top Incident Categories |
+| :---: | :---: |
+| ![Priority Resolution Performance](images/priority_performance.png) | ![Top Incident Categories](images/top_categories.png) |
