@@ -38,3 +38,12 @@ Python ETL & Feature Engineering (Deduplication + resolution_hours)
        ├──► Static Python Charts (images/priority_performance.png, images/top_categories.png)
        └──► Interactive Tableau Dashboard (tableau/servicenow_incident_dashboard.twbx)
                  └──► Exported Dashboard Preview (images/dashboard_overview.png)
+```
+
+## Visual Previews
+
+### Priority Resolution Performance
+![Priority Resolution Performance](images/priority_performance.png)
+
+### Top Incident Categories
+![Top Incident Categories](images/top_categories.png)
